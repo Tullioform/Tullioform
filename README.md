@@ -2,9 +2,9 @@
   <b>Hello 👋 Welcome to my page!</b>
 </h2>
 
-- ⚛️ Currently I am a **MsC student in Condensed Matter Physics** @ University Federico II, Naples, Italy 
+- ⚛️ I am a **MsC graduate in Condensed Matter Physics** @ University Federico II, Naples, Italy 
 - 🌍 Attended the University of **Naples Federico II** :it: and **Rijksuniversiteit Groningen** 🇳🇱
-- 👜 Working on my thesis titled **"Stability of Poor man's Majorana in a minimal quantum dots Kitaev chain"**
+- 👜 Currently I am working on the simulation of **Noisy tetron qubits based on coupled minimal Kitaev chains**
 - ⚙️ Specializing in **transport mechanics of nanoscopic/mesoscopic systems**, **open quantum systems**, **superconducting and topological quantum computing**
 - 🗣️ Languages: Italian :it: (Native), English 🇬🇧 (Professional), Spanish :es: (Basic)
 - 💻 Experienced with **Python**, **Wolfram Mathematica**
