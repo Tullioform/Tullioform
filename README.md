@@ -10,7 +10,7 @@
 - 💻 Experienced with **Python**, **Wolfram Mathematica**
 - 🚀 Passionate about **Quantum Computing, superconductors, nanotechnology, physical modeling**
 
-📫 Contact: tullio.formisano@hotmail.com, tu.formisano@studenti.unina.it
+📫 Contact: tullio.formisano@hotmail.com
 
 <!--
 **Tullioform/Tullioform** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
